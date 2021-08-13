@@ -7,13 +7,11 @@ Full `.json` file containing all properties with explanations:
 
 	// OPT: Variables for all `dotfiles`
 	// Default: None
-	"variables": [
-		{
-			"key": "RUSTC_PATH",
-			"value": "/usr/bin/rustc",
-		}
+	"variables": {
+		"RUSTC_PATH": "/usr/bin/rustc",
+		"OS": "linux",
 		//, ...
-	],
+	}
 
 	// OPT: Target path of config dir; used when no specific deploy_location was given
 	// Default: `PUNKTF_TARGET`
@@ -36,15 +34,17 @@ Full `.json` file containing all properties with explanations:
 			// OPT: Alternative deploy target (PATH: used instead of `root` + `file`, ALIAS: `root` + (alias instead of `file`))
 			// Default: None
 			"target": {
-				"kind": "alias",
-				"value": "init.vim",
+                                // Alternative file name when deployed
+				"Alias": "init.vim",
+                                // New absolute path with file name
+				// OR "Path": "/home/demo/test/init.vim",
 			},
 
 			// OPT: Custom variables for the specific file (same as above)
 			// Default: None
-			"variables": [
+			"variables": {
 				//...
-			],
+			},
 
 			// OPT: Merge operation/kind (like: Ask, Keep, Overwrite)
 			// Default: Overwrite
@@ -67,8 +67,8 @@ Yaml file:
 ```yaml
 extends: base_profile_name
 variables:
-  - key: RUSTC_PATH
-    value: "/usr/bin/rustc"
+  - RUSTC_PATH: "/usr/bin/rustc"
+  - OS: "linux"
 target: "/home/demo/.config"
 pre_hooks:
   - echo "Foo"
@@ -77,8 +77,7 @@ post_hooks:
 dotfiles:
   - path: init.vim.win
     target:
-      kind: alias
-      value: init.vim
+      Alias: "init.vim"
     variables: []
     merge: Overwrite
     template: false
