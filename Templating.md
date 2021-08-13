@@ -22,7 +22,7 @@ Define a variable which will be inserted instead of the block. The value of the 
 
 1) `$`: System environment
 2) `#`: Variables defined in the `profile` section
-2) `&`: Variables defined in the `profile.item` section
+2) `&`: Variables defined in the `profile.dotfile` section
 
 To search in more than one environment, these prefixes can be combined. The order they appear in is important, as they will be searched in order of appearance. If one environment does not have a value set for the variable, the next one is searched.
 
@@ -33,6 +33,14 @@ Valid symbols/characters for a variable name are: `(a..z|A..Z|0-9|_)`
 ### Syntax
 
 `{{$&#OS}}`
+
+## Print blocks
+
+Print blocks will simply print everything contained within the block to the command line.
+
+### Syntax
+
+`{{@print Hello World}}`
 
 ## If blocks
 
