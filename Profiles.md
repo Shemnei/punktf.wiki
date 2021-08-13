@@ -61,5 +61,26 @@ Full `.json` file containing all properties with explanations:
 		//, ...
 	]
 }
+```
 
+Yaml file:
+```yaml
+extends: base_profile_name
+variables:
+  - key: RUSTC_PATH
+    value: /usr/bin/rustc
+target: /home/demo/.config
+pre_hooks:
+  - echo "Foo"
+post_hooks:
+  - echo "Bar"
+dotfiles:
+  - path: init.vim.win
+    target:
+      kind: alias
+      value: init.vim
+    variables: []
+    merge: Overwrite
+    template: false
+    priority: 2
 ```
