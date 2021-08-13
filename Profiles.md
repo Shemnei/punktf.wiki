@@ -1,11 +1,11 @@
 Full `.json` file containing all properties with explanations:
 ```json5
 {
-	// OPT: Other profile which will be used as base for this one
+	// Optional: Other profile which will be used as base for this one
 	// Default: None
 	"extends": "base_profile_name",
 
-	// OPT: Variables for all `dotfiles`
+	// Optional: Variables for all `dotfiles`
 	// Default: None
 	"variables": {
 		"RUSTC_PATH": "/usr/bin/rustc",
@@ -13,15 +13,15 @@ Full `.json` file containing all properties with explanations:
 		//, ...
 	}
 
-	// OPT: Target path of config dir; used when no specific deploy_location was given
+	// Optional: Target path of config dir; used when no specific deploy_location was given
 	// Default: `PUNKTF_TARGET`
 	"target": "/home/demo/.config",
 
-	// OPT: Hooks which are executed once before the deployment.
+	// Optional: Hooks which are executed once before the deployment.
 	// Default: None
 	"pre_hooks": ["echo \"Foo\""],
 
-	// OPT: Hooks which are executed once after the deployment.
+	// Optional: Hooks which are executed once after the deployment.
 	// Default: None
 	"post_hooks": ["echo \"Bar\""],
 
@@ -29,32 +29,34 @@ Full `.json` file containing all properties with explanations:
 	"dotfiles": [
 		{
 			// Relative path in `dotfiles/`
-			"path": "init.vim.win",
+			"path": "init.vim.linux",
 
-			// OPT: Alternative deploy target (PATH: used instead of `root` + `file`, ALIAS: `root` + (alias instead of `file`))
+			// Optional: Alternative name for the dotfile. This name will be used instead of [`Dotfile::path`] when
+			// deploying. If this is set and the dotfile is a folder, it will be deployed under the given
+			// name and not in the root source directory.
 			// Default: None
-			"target": {
-                                // Alternative file name when deployed
-				"Alias": "init.vim",
-                                // New absolute path with file name
-				// OR "Path": "/home/demo/test/init.vim",
-			},
+			"rename": "init.vim",
 
-			// OPT: Custom variables for the specific file (same as above)
+			// Optional: Alternative deploy target path. This will be used instead of [`Profile::target`] when
+			// deploying.
+			// Default: None
+			"overwrite_target": "/home/demo/.config/nvim"
+
+			// Optional: Custom variables for the specific file (same as above)
 			// Default: None
 			"variables": {
 				//...
 			},
 
-			// OPT: Merge operation/kind (like: Ask, Keep, Overwrite)
+			// Optional: Merge operation/kind (like: Ask, Keep, Overwrite)
 			// Default: Overwrite
 			"merge": "Overwrite",
 
-			// OPT: Wether this file is a template or not (skips template actions (replace, ..) if not)
+			// Optional: Wether this file is a template or not (skips template actions (replace, ..) if not)
 			// Default: true
 			"template": false,
 
-			// OPT: Higher priority `dotfile` is allowed to overwrite lower priority one
+			// Optional: Higher priority `dotfile` is allowed to overwrite lower priority one
 			// Default: None
 			"priority": 2,
 		}
@@ -76,8 +78,8 @@ post_hooks:
   - echo "Bar"
 dotfiles:
   - path: init.vim.win
-    target:
-      Alias: "init.vim"
+	rename: init.vim
+	overwrite_target: "/home/demo/.config/nvim"
     variables: []
     merge: Overwrite
     template: false
