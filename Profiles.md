@@ -7,7 +7,7 @@ Full `.json` file containing all properties with explanations:
 
 	// OPT: Variables for all `dotfiles`
 	// Default: None
-	"variables: [
+	"variables": [
 		{
 			"key": "RUSTC_PATH",
 			"value": "/usr/bin/rustc",
@@ -43,7 +43,7 @@ Full `.json` file containing all properties with explanations:
 			// OPT: Custom variables for the specific file (same as above)
 			// Default: None
 			"variables": [
-				...
+				//...
 			],
 
 			// OPT: Merge operation/kind (like: Ask, Keep, Overwrite)
