@@ -1,14 +1,3 @@
-# Default system environment variables
-
-`punktf` injects some default system environment variables if they are not present.
-The following are implemented:
-
-- `PUNKTF_ARCH`: Architecture of the system which compiled `punktf`
-- `PUNKTF_OS`: Operating system of the system which compiled `punktf`
-- `PUNKTF_FAMILY`: Family of the operating system which compiled `punktf`
-
-The values for these variables are available at <https://doc.rust-lang.org/reference/conditional-compilation.html>.
-
 # Layout
 
 Full `.json` file containing all properties with explanations:
