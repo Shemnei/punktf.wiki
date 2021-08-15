@@ -4,9 +4,11 @@ Full `.json` file containing all properties with explanations:
 
 ```json5
 {
-	// Optional: Other profile which will be used as base for this one
+	// Optional: Other profiles which will be used as base for this one. The order in which they are specified matters, the higher up the higher the priority for overwrites of values.
 	// Default: None
-	"extends": "base_profile_name",
+	"extends": [
+            "base_profile_name"
+        ]
 
 	// Optional: Variables for all `dotfiles`
 	// Default: None
@@ -70,7 +72,8 @@ Full `.json` file containing all properties with explanations:
 
 Yaml file:
 ```yaml
-extends: base_profile_name
+extends:
+  - base_profile_name
 variables:
   - RUSTC_PATH: "/usr/bin/rustc"
   - OS: "linux"
