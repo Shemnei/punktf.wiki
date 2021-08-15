@@ -84,8 +84,8 @@ post_hooks:
   - echo "Bar"
 dotfiles:
   - path: init.vim.win
-	rename: init.vim
-	overwrite_target: "/home/demo/.config/nvim"
+    rename: init.vim
+    overwrite_target: "/home/demo/.config/nvim"
     variables: []
     merge: Overwrite
     template: false
