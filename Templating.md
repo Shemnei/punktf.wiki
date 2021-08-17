@@ -6,6 +6,9 @@ The following are implemented:
 - `PUNKTF_TARGET_ARCH`: Architecture of the system which compiled `punktf`
 - `PUNKTF_TARGET_OS`: Operating system of the system which compiled `punktf`
 - `PUNKTF_TARGET_FAMILY`: Family of the operating system which compiled `punktf`
+- `PUNKTF_CURRENT_SOURCE`: `punktf` source directory used for the current operation
+- `PUNKTF_CURRENT_TARGET`: `punktf` target directory used for the current operation
+- `PUNKTF_CURRENT_PROFILE`: `punktf` profile used for the current operation
 
 The values for these variables are available at <https://doc.rust-lang.org/reference/conditional-compilation.html>.
 
