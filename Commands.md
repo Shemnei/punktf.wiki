@@ -38,14 +38,14 @@ Used to deploy punktf profiles.
 
 ```
 USAGE:
-    punktf deploy [FLAGS] <profile>
+    punktf deploy [FLAGS] [OPTIONS] <PROFILE>
 
 ARGS:
-    <profile>
+    <PROFILE>
             Name of the profile to deploy.
 
             The name should be the file name of the profile without an extension (e.g.
-            `profiles/arch.json` should be given as `arch`).
+            `profiles/arch.json` should be given as `arch`). [env: PUNKTF_PROFILE=]
 
 FLAGS:
     -d, --dry-run
@@ -55,10 +55,16 @@ FLAGS:
             when run without this flag.
 
     -h, --help
-            Prints help information
+            Print help information
 
     -V, --version
-            Prints version information
+            Print version information
+
+OPTIONS:
+    -t, --target <TARGET>
+            Alternative deployment target path.
+
+            This path will take precendence over all other ways to define a deployment path.
 ```
 
 Example commands:
