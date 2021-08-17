@@ -49,7 +49,7 @@ Valid symbols/characters for a variable name are: `(a..z|A..Z|0-9|_)`
 
 ## Print blocks
 
-Print blocks will simply print everything contained within the block to the command line.
+Print blocks will simply print everything contained within the block to the command line. The content of the print block **won't** be resolved, meaning it will be printed 1 to 1 (e.g. no variables are resolved).
 
 ### Syntax
 
