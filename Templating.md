@@ -1,11 +1,14 @@
 # Default system environment variables
 
 `punktf` injects some default system environment variables if they are not present. These variable are set during compilation of `punktf` so you get the values of the compiling system. In most cases the values should be the same when running a compiled executable on another system.
-The following are implemented:
+
+The following are implemented (can be overwritten by defining a environment variable with the same name):
 
 - `PUNKTF_TARGET_ARCH`: Architecture of the system which compiled `punktf`
 - `PUNKTF_TARGET_OS`: Operating system of the system which compiled `punktf`
 - `PUNKTF_TARGET_FAMILY`: Family of the operating system which compiled `punktf`
+
+The following variables are accessible for templates **and** hooks (can **not** be overwritten by defining a environment variable with the same name):
 - `PUNKTF_CURRENT_SOURCE`: `punktf` source directory used for the current operation
 - `PUNKTF_CURRENT_TARGET`: `punktf` target directory used for the current operation
 - `PUNKTF_CURRENT_PROFILE`: `punktf` profile used for the current operation
