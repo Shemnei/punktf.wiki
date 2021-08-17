@@ -1,6 +1,6 @@
 # Default system environment variables
 
-`punktf` injects some default system environment variables if they are not present.
+`punktf` injects some default system environment variables if they are not present. These variable are set during compilation of `punktf` so you get the values of the compiling system. In most cases the values should be the same when running a compiled executable on another system.
 The following are implemented:
 
 - `PUNKTF_TARGET_ARCH`: Architecture of the system which compiled `punktf`
