@@ -74,9 +74,10 @@ Yaml file:
 ```yaml
 extends:
   - base_profile_name
+# DON'T add '-' infront of the variable names (e.g. - OS: "linux")
 variables:
-  - RUSTC_PATH: "/usr/bin/rustc"
-  - OS: "linux"
+  RUSTC_PATH: "/usr/bin/rustc"
+  OS: "linux"
 target: "/home/demo/.config"
 pre_hooks:
   - echo "Foo"
