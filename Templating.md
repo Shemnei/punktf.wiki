@@ -70,7 +70,7 @@ Each if related block must be prefixed with `{{@` and end with `}}`.
 Currently the only supported if syntax is:
 
 - Check if the value of a variable is (not) equal to the literal given: `{{VAR}} (==|!=) "LITERAL"`
-- Check if a value for a variable exists: `{{VAR}}`
+- Check if a value for a variable (not) exists: `(!){{VAR}}`
 
 Other blocks can be nested inside the `if`, `elif` and `else` bodies.
 
@@ -89,5 +89,9 @@ Other blocks can be nested inside the `if`, `elif` and `else` bodies.
         {{@fi}}
 {{@else}}
 	print("No value for variable `OS` set")
+{{@fi}}
+
+{{@if !{{OS}}}}
+    {{!-- Run when variable `OS` does not exist/is not set --}}
 {{@fi}}
 ```
