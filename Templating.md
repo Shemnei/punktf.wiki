@@ -40,8 +40,8 @@ Everything inside will be copied over as is. It can be used to  copied over `{{`
 Define a variable which will be inserted instead of the block. The value of the variable can be gotten from three different environments which can be defined by specifying a prefix:
 
 1) `$`: System environment
-2) `#`: Variables defined in the `profile` section
-2) `&`: Variables defined in the `profile.dotfile` section
+2) `#`: Profile-variables defined in the `profile`
+2) `&`: Dotfile-variables defined in the `dotfile` section of a profile
 
 To search in more than one environment, these prefixes can be combined. The order they appear in is important, as they will be searched in order of appearance. If one environment does not have a value set for the variable, the next one is searched.
 
