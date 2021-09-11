@@ -19,6 +19,8 @@ The `LineTerminator` transformer replaces all occurrences of one kind of line te
 
 ### Usage
 
+Define the following in either the root of the profile or a specific dotfile:
+
 ```yaml
 transformers:
   - LineTerminator: Crlf
