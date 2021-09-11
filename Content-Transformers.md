@@ -6,6 +6,11 @@ A transform takes the contents of a dotfile, processes it and returns a new vers
 
 The contents are either a resolved template or a non-template dotfile.
 
+# Order of execution
+
+1) Content transformers specified in the profile
+2) Content transformers specified in the specific dotfile
+
 # Available Transformers
 
 ## LineTerminator
