@@ -19,8 +19,8 @@ The `LineTerminator` transformer replaces all occurrences of one kind of line te
 
 ### Options
 
-- `Lf` will replace all `\r\n` with a single `\n` (windows style -> unix style)
-- `Crlf` will replace all `\n` with a `\r\n` (unix style -> windows style)
+- `LF` will replace all `\r\n` with a single `\n` (windows style -> unix style)
+- `CRLF` will replace all `\n` with a `\r\n` (unix style -> windows style)
 
 ### Usage
 
@@ -28,5 +28,5 @@ Define the following in either the root of the profile or a specific dotfile:
 
 ```yaml
 transformers:
-  - LineTerminator: Crlf
+  - LineTerminator: CRLF
 ```
