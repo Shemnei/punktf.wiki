@@ -20,7 +20,7 @@ Full `.json` file containing all properties with explanations:
 
         // Optional: Content transformer. These will take the content of a dotfile, process it and return a new version of it.
         "transformers": [
-            { "LineTerminator": "Crlf" }
+            { "LineTerminator": "CRLF" }
         ],
 
 	// Optional: Target path of config dir; used when no specific deploy_location was given
@@ -60,7 +60,7 @@ Full `.json` file containing all properties with explanations:
 
                         // Optional: Content transformer. These will take the content of a dotfile, process it and return a new version of it.
                         "transformers": [
-                            { "LineTerminator": "Crlf" }
+                            { "LineTerminator": "CRLF" }
                         ],
 
 			// Optional: Merge operation/kind (like: Ask, Keep, Overwrite)
@@ -89,7 +89,7 @@ variables:
   RUSTC_PATH: "/usr/bin/rustc"
   OS: "linux"
 transformers:
-  - LineTerminator: Crlf
+  - LineTerminator: CRLF
 target: "/home/demo/.config"
 pre_hooks:
   - echo "Foo"
