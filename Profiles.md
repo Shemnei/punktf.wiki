@@ -7,8 +7,8 @@ Full `.json` file containing all properties with explanations:
 	// Optional: Other profiles which will be used as base for this one. The order in which they are specified matters, the higher up the higher the priority for overwrites of values.
 	// Default: None
 	"extends": [
-            "base_profile_name"
-        ]
+        "base_profile_name"
+    ]
 
 	// Optional: Variables for all `dotfiles`
 	// Default: None
