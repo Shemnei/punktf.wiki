@@ -8,7 +8,7 @@ Full `.json` file containing all properties with explanations:
 	// Default: None
 	"extends": [
         "base_profile_name"
-    ]
+    ],
 
 	// Optional: Variables for all `dotfiles`
 	// Default: None
@@ -16,7 +16,7 @@ Full `.json` file containing all properties with explanations:
 		"RUSTC_PATH": "/usr/bin/rustc",
 		"OS": "linux",
 		//, ...
-	}
+	},
 
     // Optional: Content transformer. These will take the content of a dotfile, process it and return a new version of it.
     "transformers": [
