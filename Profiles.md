@@ -18,10 +18,10 @@ Full `.json` file containing all properties with explanations:
 		//, ...
 	}
 
-        // Optional: Content transformer. These will take the content of a dotfile, process it and return a new version of it.
-        "transformers": [
-            { "LineTerminator": "CRLF" }
-        ],
+    // Optional: Content transformer. These will take the content of a dotfile, process it and return a new version of it.
+    "transformers": [
+        { "LineTerminator": "CRLF" }
+    ],
 
 	// Optional: Target path of config dir; used when no specific deploy_location was given
 	// Default: `PUNKTF_TARGET`
